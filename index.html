@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional CV of Dicky Aldian Pratama - Full-Stack Developer, IoT Engineer & Cybersecurity Enthusiast">
+    <title>Dicky Aldian Pratama | Professional CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>DAP<span class="logo-bracket">/&gt;</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#certifications" class="mobile-link">Certifications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge animate-on-scroll">
+                    <i class="fas fa-circle status-dot"></i>
+                    Open to Opportunities
+                </div>
+                <h1 class="hero-name animate-on-scroll">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name-main">Dicky Aldian</span>
+                    <span class="name-accent">Pratama</span>
+                </h1>
+                <div class="hero-title animate-on-scroll">
+                    <span class="title-static">I'm a</span>
+                    <span class="title-dynamic" id="typed-text"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+                <p class="hero-description animate-on-scroll">
+                    Versatile Full-Stack Developer with expertise in mobile development, web engineering, 
+                    IoT systems, and cybersecurity. Passionate about building secure, scalable applications 
+                    and bridging the gap between hardware and software.
+                </p>
+                <div class="hero-actions animate-on-scroll">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Get In Touch
+                    </a>
+                    <a href="#experience" class="btn btn-outline">
+                        <i class="fas fa-briefcase"></i> View Projects
+                    </a>
+                    <button class="btn btn-icon" id="download-cv" title="Download CV">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="hero-stats animate-on-scroll">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="7">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Tech Stacks</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="photo-container">
+                    <div class="photo-ring"></div>
+                    <div class="photo-ring ring-2"></div>
+                    <img src="photo.jpg" alt="Dicky Aldian Pratama" class="profile-photo" id="profile-photo">
+                    <div class="photo-decoration dec-1">
+                        <i class="fab fa-flutter"></i>
+                    </div>
+                    <div class="photo-decoration dec-2">
+                        <i class="fab fa-laravel"></i>
+                    </div>
+                    <div class="photo-decoration dec-3">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <div class="photo-decoration dec-4">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Professional <span class="gradient-text">Profile</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Personal Information</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <span class="info-label">Date of Birth</span>
+                                <span class="info-value">November 14, 2002</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Address</span>
+                                <span class="info-value">Jl. Harapan Jaya No. 17B, Payung Sekaki, Labuh Baru Barat, Pekanbaru, Riau, Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <span class="info-label">Languages</span>
+                                <span class="info-value">Bahasa Indonesia (Native) • English (Intermediate – TOEFL Certified)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Career Objective</h3>
+                    <p class="about-text">
+                        Motivated and detail-oriented Information Technology student with hands-on experience 
+                        in full-stack development, mobile engineering, IoT systems, and network security. 
+                        Seeking to leverage strong technical foundation and project experience to contribute 
+                        to innovative technology solutions at a leading global organization. Committed to 
+                        continuous learning, secure coding practices, and delivering high-quality, 
+                        production-ready applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-dark" id="experience">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Experience & Projects</span>
+                <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <!-- Security Officer -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Security Officer</h3>
+                                <span class="timeline-company">Professional Experience</span>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar"></i> 1 Year
+                            </span>
+                        </div>
+                        <p class="timeline-description">
+                            Developed strong discipline, attention to detail, situational awareness, and 
+                            professional communication skills. This role instilled a security-first mindset 
+                            that directly translates to my cybersecurity and network security expertise.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Discipline</span>
+                            <span class="tag">Situational Awareness</span>
+                            <span class="tag">Communication</span>
+                            <span class="tag">Security Mindset</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full-Stack Mobile Developer -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Full-Stack Mobile Developer</h3>
+                                <span class="timeline-company">Independent Project</span>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar"></i> Feb 2026 – May 2026
+                            </span>
+                        </div>
+
+                        <div class="project-cards">
+                            <!-- Project 1 -->
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-qrcode"></i></div>
+                                <div class="project-content">
+                                    <h4>Photobooth Registration & Payment System</h4>
+                                    <p>Developed a web-based registration platform using Laravel and JavaScript, integrating dynamic QR code generation and automated payment polling.</p>
+                                    <div class="project-tech">
+                                        <span>Laravel</span><span>JavaScript</span><span>QR Code API</span><span>Payment Gateway</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 2 -->
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-cloud"></i></div>
+                                <div class="project-content">
+                                    <h4>Cloud-Integrated Image Gallery App</h4>
+                                    <p>Built a Flutter mobile application that securely fetches and displays media assets from Google Drive API using Service Account authentication.</p>
+                                    <div class="project-tech">
+                                        <span>Flutter</span><span>Dart</span><span>Google Drive API</span><span>Service Account Auth</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 3 -->
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="project-content">
+                                    <h4>Admin Dashboard Platform</h4>
+                                    <p>Designed and implemented a comprehensive Admin Dashboard using Laravel Sanctum for secure token-based authentication and GetX for reactive state management.</p>
+                                    <div class="project-tech">
+                                        <span>Laravel Sanctum</span><span>GetX</span><span>REST API</span><span>Token Auth</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Network Security -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Network Security & Analysis</h3>
+                                <span class="timeline-company">Independent Research</span>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar"></i> 2026
+                            </span>
+                        </div>
+
+                        <div class="project-cards">
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-search"></i></div>
+                                <div class="project-content">
+                                    <h4>Network Traffic Analysis</h4>
+                                    <p>Utilized Wireshark to intercept, filter, and analyze local network packets, identifying potential vulnerabilities and verifying secure data transmission during API testing.</p>
+                                    <div class="project-tech">
+                                        <span>Wireshark</span><span>Packet Analysis</span><span>API Testing</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-lock"></i></div>
+                                <div class="project-content">
+                                    <h4>Privacy & Security Optimization</h4>
+                                    <p>Implemented secure Private DNS configurations using DNS over TLS (DoT) protocols (Cloudflare/Google) on mobile devices to mitigate MitM attacks and enhance user privacy.</p>
+                                    <div class="project-tech">
+                                        <span>DNS over TLS</span><span>Cloudflare</span><span>MitM Defense</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-certificate"></i></div>
+                                <div class="project-content">
+                                    <h4>Secure Communication Verification</h4>
+                                    <p>Audited backend communication channels to ensure complete implementation of HTTPS/TLS protocols, guaranteeing encrypted end-to-end data payload and tokens.</p>
+                                    <div class="project-tech">
+                                        <span>HTTPS/TLS</span><span>Security Audit</span><span>E2E Encryption</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IoT Development -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>IoT & Embedded Systems Development</h3>
+                                <span class="timeline-company">Independent Project</span>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar"></i> 2026
+                            </span>
+                        </div>
+
+                        <div class="project-cards">
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-cogs"></i></div>
+                                <div class="project-content">
+                                    <h4>Smart Embedded System Development</h4>
+                                    <p>Designed and programmed IoT firmware using C/C++ on ESP32/NodeMCU microcontrollers to interface with various hardware sensors and actuators.</p>
+                                    <div class="project-tech">
+                                        <span>ESP32</span><span>NodeMCU</span><span>C/C++</span><span>Firmware</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-satellite-dish"></i></div>
+                                <div class="project-content">
+                                    <h4>Real-Time Data Communication</h4>
+                                    <p>Implemented MQTT and RESTful API protocols to establish lightweight, low-latency data transmission between embedded hardware and cloud backends.</p>
+                                    <div class="project-tech">
+                                        <span>MQTT</span><span>RESTful API</span><span>Cloud Backend</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-tablet-alt"></i></div>
+                                <div class="project-content">
+                                    <h4>Mobile Dashboard Integration</h4>
+                                    <p>Connected IoT data streams into a Flutter mobile application using GetX, enabling users to monitor sensor telemetries and control hardware states remotely in real-time.</p>
+                                    <div class="project-tech">
+                                        <span>Flutter</span><span>GetX</span><span>Real-Time</span><span>IoT Dashboard</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-code"></i> Technical Skills</span>
+                <h2 class="section-title">My <span class="gradient-text">Expertise</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Mobile Development -->
+                <div class="skill-card animate-on-scroll" data-category="mobile">
+                    <div class="skill-card-header">
+                        <div class="skill-icon mobile">
+                            <i class="fas fa-mobile-screen-button"></i>
+                        </div>
+                        <h3>Mobile Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Flutter (Dart)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GetX State Management</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Android Studio</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">WebView Integration</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Mobile UI/UX</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web & Backend -->
+                <div class="skill-card animate-on-scroll" data-category="web">
+                    <div class="skill-card-header">
+                        <div class="skill-icon web">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Web & Backend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Laravel (PHP)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">RESTful API Development</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Laravel Sanctum (Auth)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="83"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps & Databases -->
+                <div class="skill-card animate-on-scroll" data-category="devops">
+                    <div class="skill-card-header">
+                        <div class="skill-icon devops">
+                            <i class="fab fa-docker"></i>
+                        </div>
+                        <h3>DevOps & Databases</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Nginx</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git / GitHub</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Cloud Shell Environment</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Network Security -->
+                <div class="skill-card animate-on-scroll" data-category="security">
+                    <div class="skill-card-header">
+                        <div class="skill-icon security">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h3>Network Security & Pentesting</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Wireshark (Packet Analysis)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Nmap (Reconnaissance)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DNS over TLS (DoT)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTTPS/TLS Architecture</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="83"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Vulnerability Assessment</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="76"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IoT -->
+                <div class="skill-card animate-on-scroll" data-category="iot">
+                    <div class="skill-card-header">
+                        <div class="skill-icon iot">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3>Internet of Things (IoT)</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">ESP32 / NodeMCU</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Embedded C/C++</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MQTT Protocol</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Hardware-Software Integration</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Design -->
+                <div class="skill-card animate-on-scroll" data-category="design">
+                    <div class="skill-card-header">
+                        <div class="skill-icon design">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Digital Design & Motion</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">CorelDRAW (Vector Graphics)</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Adobe Animate</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Keyframing & Audio Sync</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Motion Assets Creation</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="68"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="soft-skills animate-on-scroll">
+                <h3 class="soft-skills-title">Soft Skills & Methodologies</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Agile / XP</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-brain"></i>
+                        <span>Analytical Problem Solving</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-comments"></i>
+                        <span>Technical Communication</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-random"></i>
+                        <span>Adaptability</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <span>Critical Thinking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-dark" id="education">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Education</span>
+                <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+            </div>
+
+            <div class="education-grid">
+                <div class="edu-card edu-current animate-on-scroll">
+                    <div class="edu-year">2022 – Present</div>
+                    <div class="edu-content">
+                        <div class="edu-badge">Current</div>
+                        <h3>Universitas Muhammadiyah Riau (UMRI)</h3>
+                        <p class="edu-field">Informatic Engineering</p>
+                        <p class="edu-detail">Semester 6 – Actively pursuing a degree in IT with focus on software engineering, network security, and IoT systems development.</p>
+                    </div>
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                </div>
+
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2018 – 2021</div>
+                    <div class="edu-content">
+                        <h3>MAN Asahan</h3>
+                        <p class="edu-field">Senior High School</p>
+                        <p class="edu-detail">Completed senior secondary education with strong foundation in sciences and mathematics.</p>
+                    </div>
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                </div>
+
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2015 – 2018</div>
+                    <div class="edu-content">
+                        <h3>SMPN 18 Pekanbaru</h3>
+                        <p class="edu-field">Junior High School</p>
+                        <p class="edu-detail">Completed junior secondary education in Pekanbaru, Riau.</p>
+                    </div>
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                </div>
+
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2009 – 2015</div>
+                    <div class="edu-content">
+                        <h3>SDN 168 Pekanbaru</h3>
+                        <p class="edu-field">Elementary School</p>
+                        <p class="edu-detail">Completed primary education in Pekanbaru, Riau.</p>
+                    </div>
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-award"></i> Certifications & Training</span>
+                <h2 class="section-title">Professional <span class="gradient-text">Development</span></h2>
+            </div>
+
+            <div class="cert-grid">
+                <div class="cert-card animate-on-scroll">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Cyber Security Course</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> dibimbing.id</p>
+                        <p class="cert-desc">Comprehensive training in cybersecurity fundamentals, threat analysis, vulnerability assessment, and security best practices.</p>
+                    </div>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        Certified
+                    </div>
+                </div>
+
+                <div class="cert-card animate-on-scroll">
+                    <div class="cert-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>TOEFL Certificate</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> INEO Academy</p>
+                        <p class="cert-desc">Test of English as a Foreign Language certification demonstrating proficiency in academic English reading, writing, listening, and speaking.</p>
+                    </div>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        Certified
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="languages-section animate-on-scroll">
+                <h3 class="languages-title"><i class="fas fa-globe-americas"></i> Language Proficiency</h3>
+                <div class="languages-grid">
+                    <div class="lang-card">
+                        <div class="lang-flag">🇮🇩</div>
+                        <h4>Bahasa Indonesia</h4>
+                        <div class="lang-level">
+                            <div class="lang-bar">
+                                <div class="lang-progress" data-width="98"></div>
+                            </div>
+                            <span class="lang-label">Native / Active</span>
+                        </div>
+                    </div>
+                    <div class="lang-card">
+                        <div class="lang-flag">🇬🇧</div>
+                        <h4>English</h4>
+                        <div class="lang-level">
+                            <div class="lang-bar">
+                                <div class="lang-progress" data-width="65"></div>
+                            </div>
+                            <span class="lang-label">Intermediate (TOEFL Certified)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Contact</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">I'm actively seeking new opportunities. Feel free to reach out!</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:bgdicky123@gmail.com" class="contact-card animate-on-scroll">
+                    <div class="contact-icon email-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>bgdicky123@gmail.com</p>
+                </a>
+
+                <a href="tel:+6283199116298" class="contact-card animate-on-scroll">
+                    <div class="contact-icon phone-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+62 831 9911 6298</p>
+                </a>
+
+                <a href="https://wa.me/6283199116298" target="_blank" class="contact-card animate-on-scroll">
+                    <div class="contact-icon whatsapp-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+62 831 9911 6298</p>
+                </a>
+
+                <div class="contact-card animate-on-scroll">
+                    <div class="contact-icon location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Pekanbaru, Riau, Indonesia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-bracket">&lt;</span>DAP<span class="logo-bracket">/&gt;</span>
+                    <p>Building the future, one line of code at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dicky Aldian Pratama. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
